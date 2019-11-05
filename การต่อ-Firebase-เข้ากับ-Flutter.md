@@ -20,7 +20,7 @@
 
 `apply plugin: 'com.google.gms.google-services'` 
 
-ไว้บรรทัดล่างสุดของไฟล์ android/app/build.gradle และปรับ minSdkVersion จาก 16 เป็น 21
+ไว้บรรทัดล่างสุดของไฟล์ android/app/build.gradle และปรับ minSdkVersion จากในรูปเป็น 16 ให้เปลี่ยนเป็น 21
 ![5](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/5.jpg)
 ![android1](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/android1.jpg)
 
