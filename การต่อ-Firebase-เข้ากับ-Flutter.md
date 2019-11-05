@@ -32,4 +32,20 @@
 
 * กด Next ไปเรื่อยๆ เพื่อ Skip ได้เลย
 
+2. ใน root folder เปิดไฟล์ `pubspec.yaml` เพิ่ม
 
+`firebase_core: ^0.4.0+9`
+
+ต่อจาก flutter
+
+![flutter1](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/flutter1.jpg)
+
+3. เพิ่ม plugin อื่นๆ ที่ต้องการเพิ่ม
+
+`firebase_analytics: ^5.0.2`
+`firebase_auth: ^0.14.0+5`
+`cloud_firestore: ^0.12.9+5`
+
+![flutter2](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/flutter2.jpg)
+
+4. Run `flutter packages get`
