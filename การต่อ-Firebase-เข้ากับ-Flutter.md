@@ -20,8 +20,9 @@
 
 `apply plugin: 'com.google.gms.google-services'` 
 
-ไว้บรรทัดล่างสุดของไฟล์ android/app/build.gradle
+ไว้บรรทัดล่างสุดของไฟล์ android/app/build.gradle และปรับ minSdkVersion จาก 16 เป็น 21
 ![5](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/5.jpg)
+![android1](https://github.com/FlutterInThai/Flutter-zero-to-hero-workshop/blob/master/wiki/firebase/android1.jpg)
 
 **iOS app**
 * กด Add app และกรอก bundle ID (ถ้าหาไม่เจออยู่ในไฟล์ `ios\Runner.xcodeproj\project.pbxproj` ชื่อ PRODUCT_BUNDLE_IDENTIFIER หรือใช้ Xcode เปิดดูใน tab General)
